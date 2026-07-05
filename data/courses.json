@@ -1,0 +1,61 @@
+{
+  "courses": [
+    {
+      "code": "ENSF 337",
+      "title": "Data Structures, Algorithms, and Analysis",
+      "prereqs": ["ENSF 338"],
+      "coreqs": [],
+      "sections": [
+        {"section_id": "L01", "days": ["Mon", "Wed"], "start": "09:00", "end": "10:15", "seats": 40},
+        {"section_id": "L02", "days": ["Tue", "Thu"], "start": "12:30", "end": "13:45", "seats": 40}
+      ]
+    },
+    {
+      "code": "ENSF 338",
+      "title": "Software Data Structures and Algorithms",
+      "prereqs": [],
+      "coreqs": [],
+      "sections": [
+        {"section_id": "L01", "days": ["Mon", "Wed"], "start": "11:00", "end": "12:15", "seats": 35}
+      ]
+    },
+    {
+      "code": "SENG 371",
+      "title": "Software Requirements and Design",
+      "prereqs": ["SENG 300"],
+      "coreqs": [],
+      "sections": [
+        {"section_id": "L01", "days": ["Tue", "Thu"], "start": "09:30", "end": "10:45", "seats": 50}
+      ]
+    },
+    {
+      "code": "SENG 300",
+      "title": "Introduction to Software Engineering",
+      "prereqs": [],
+      "coreqs": [],
+      "sections": [
+        {"section_id": "L01", "days": ["Mon", "Wed", "Fri"], "start": "10:00", "end": "10:50", "seats": 60},
+        {"section_id": "L02", "days": ["Tue", "Thu"], "start": "14:00", "end": "15:15", "seats": 60}
+      ]
+    },
+    {
+      "code": "SENG 401",
+      "title": "Software Engineering Project Management",
+      "prereqs": ["SENG 300"],
+      "coreqs": [],
+      "sections": [
+        {"section_id": "L01", "days": ["Mon", "Wed"], "start": "13:00", "end": "14:15", "seats": 45}
+      ]
+    },
+    {
+      "code": "CPSC 457",
+      "title": "Principles of Operating Systems",
+      "prereqs": ["ENSF 338"],
+      "coreqs": [],
+      "sections": [
+        {"section_id": "L01", "days": ["Tue", "Thu"], "start": "09:30", "end": "10:45", "seats": 55},
+        {"section_id": "L02", "days": ["Mon", "Wed", "Fri"], "start": "12:00", "end": "12:50", "seats": 55}
+      ]
+    }
+  ]
+}
